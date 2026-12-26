@@ -39,7 +39,7 @@
     "CHANGELOG.md"
   ],
   "dependencies": {
-    "ethers": "6.17.0"
+    "ethers": "6.18.0"
   },
   "devDependencies": {
     "typescript": "5.9.3",
